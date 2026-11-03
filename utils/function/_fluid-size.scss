@@ -18,6 +18,9 @@
  * @return {Number} - The clamped or maximum value calculated based on viewport widths
  */
 @use "sass:math";
+@use "../variables" as *;
+@use "remify" as *;
+@use "strip-unit" as *;
 
 @function fluid-size(
   $minValue,
